@@ -92,6 +92,27 @@
       "review_level": "Primary README and metadata reviewed; application not runtime-tested"
     },
     {
+      "id": "orkas",
+      "name": "Orkas",
+      "category": "personal-agents",
+      "repository": "Orkas-AI/Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "interface": "Desktop / macOS and Windows",
+      "interface_zh": "桌面 / macOS 和 Windows",
+      "description": "A desktop workspace where a lead agent coordinates specialists to turn briefs and source files into editable documents and spreadsheets.",
+      "description_zh": "桌面工作区由主智能体协调多个专用智能体，把任务说明和源文件整理成可编辑的文档与表格。",
+      "requirements": "Use the macOS or Windows desktop app and configure a model. Check the totals against the source files. The desktop repository is MIT. Provider usage and optional managed services have separate terms.",
+      "requirements_zh": "需使用 macOS 或 Windows 客户端并配置模型。输出金额应与源文件核对。桌面版仓库采用 MIT 许可，模型用量和可选托管服务适用各自条款。",
+      "stars": 7692,
+      "pushed_at": "2026-12-03T22:48:34Z",
+      "archived": false,
+      "license_spdx": "MIT",
+      "license_url": "https://api.github.com/licenses/mit",
+      "reviewed_on": "2026-12-04",
+      "source": "https://github.com/Orkas-AI/Orkas/blob/main/README.md",
+      "review_level": "Primary README and metadata reviewed; application not runtime-tested"
+    },
+    {
       "id": "deep-agents",
       "name": "Deep Agents",
       "category": "personal-agents",
