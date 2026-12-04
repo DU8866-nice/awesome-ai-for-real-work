@@ -11,10 +11,13 @@ Reviewed: **2026-10-26**. Counts are a dated GitHub API snapshot, not a live ran
 
 ## Selection snapshot / 收录快照
 
+The Orkas row was checked on December 4, 2026 against its primary README and GitHub metadata. / Orkas 行于 2026 年 12 月 4 日核对官方 README 和 GitHub 仓库信息。
+
 | Project | Stars | Last push (UTC) | API license classification | Primary README |
 | --- | ---: | --- | --- | --- |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 393,073 | 2026-10-26T05:30:27Z | MIT | [Source](https://github.com/openclaw/openclaw/blob/main/README.md) |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 257,116 | 2026-10-26T05:30:27Z | MIT | [Source](https://github.com/NousResearch/hermes-agent/blob/main/README.md) |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | 7,692 | 2026-12-03T22:48:34Z | MIT | [Source](https://github.com/Orkas-AI/Orkas/blob/main/README.md) |
 | [Deep Agents](https://github.com/langchain-ai/deepagents) | 30,589 | 2026-10-26T05:20:05Z | MIT | [Source](https://github.com/langchain-ai/deepagents/blob/main/README.md) |
 | [n8n](https://github.com/n8n-io/n8n) | 208,610 | 2026-10-26T00:47:05Z | NOASSERTION | [Source](https://github.com/n8n-io/n8n/blob/master/README.md) |
 | [Activepieces](https://github.com/activepieces/activepieces) | 25,226 | 2026-10-26T05:25:49Z | NOASSERTION | [Source](https://github.com/activepieces/activepieces/blob/main/README.md) |
@@ -48,6 +51,7 @@ Reviewed: **2026-10-26**. Counts are a dated GitHub API snapshot, not a live ran
 
 | Project | Note / 说明 |
 | --- | --- |
+| Orkas | MIT desktop repository. A model must be configured, and provider or optional managed-service terms are separate. / 桌面仓库为 MIT，模型和可选托管服务适用各自条款。 |
 | n8n | Fair-code; Sustainable Use and enterprise licenses. Cloud and AI API costs are separate. / 使用限制型许可，云端与模型费用分开判断。 |
 | Activepieces | MIT Community Edition; commercial enterprise features. / 区分社区与企业功能。 |
 | Dify | Modified Apache-based license with additional conditions. / 基于 Apache 并含附加条件。 |
